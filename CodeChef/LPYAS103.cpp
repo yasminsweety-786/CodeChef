@@ -1,0 +1,1 @@
+The while loop prints the value of x and increments it by 2 in each iteration until x becomes greater than or equal to 5
