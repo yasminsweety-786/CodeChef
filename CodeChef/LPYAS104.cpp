@@ -1,0 +1,1 @@
+In a while loop, the condition is checked before each iteration, and if it is true, the loop body is executed
