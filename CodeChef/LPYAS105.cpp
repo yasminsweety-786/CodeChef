@@ -1,0 +1,1 @@
+If the initial condition of a while loop is false, the loop is skipped, and the code inside the loop is not executed
