@@ -1,0 +1,1 @@
+Since the initial value of x is 1 and it keeps on increasing it will never be less than or equal to 0, it is an infinite loop
